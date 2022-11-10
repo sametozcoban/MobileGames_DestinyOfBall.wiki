@@ -1,0 +1,3 @@
+![destiny_of_balls](https://user-images.githubusercontent.com/91124447/201160893-acab4ba1-eea4-4e76-9562-6701431ce655.png)
+
+Oyunumu Angry Birds oyunundan esinlenerek yaptım. Mobile Oyun olarak yapmış olduğum oyunumda giriş ekranı vs. bulunmamaktadır. Sahne tasarımı olarak devamını getireceğim oyunun sadece bir kısmını sizelere göstermiş bulunmaktayım. Yararlanmak isteyen arkadaşlarım anlayamadıkları kısımlarda yardımcı olmak isterim. Kullanmış olduğum assetler Asset Store üzerinden ücretsiz olarak aldığım assetlerdir. 
